@@ -1,5 +1,5 @@
 [project]
-name = "rootly-mcp-server"
+name = "iflow-mcp_rootly-ai-labs-rootly-mcp-server"
 version = "2.2.3"
 description = "Secure Model Context Protocol server for Rootly APIs with AI SRE capabilities, comprehensive error handling, and input validation"
 readme = "README.md"
